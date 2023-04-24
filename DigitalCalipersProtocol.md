@@ -1,5 +1,7 @@
-The used [calipers](https://aliexpress.ru/item/1005001733173177.html?spm=a2g2w.orderdetail.0.0.27464aa6vKfKtE&sku_id=12000017383900795) 
-The data contain 24 bits and transfered in LSB order
+The used [calipers](https://aliexpress.ru/item/1005001733173177.html?spm=a2g2w.orderdetail.0.0.27464aa6vKfKtE&sku_id=12000017383900795)  
+
+The data contain 24 bits and transfered in LSB order  
+Binary value represents mm/100 value (in mm mode)  
 
 ![DataTransfer](https://github.com/mvbasov/SBCCtl/blob/master/Images/CalipersProtocol/00_DataTransfer.png)
 ![24BitsTransfer](https://github.com/mvbasov/SBCCtl/blob/master/Images/CalipersProtocol/01_24BitsTransfer.png)
