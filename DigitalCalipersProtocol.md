@@ -3,7 +3,7 @@ The used [calipers](https://aliexpress.ru/item/1005001733173177.html?spm=a2g2w.o
 The data contain 24 bits and transfered in LSB order  
 Binary value represents mm/100 value (in mm mode)  
 
-![DataTransfer](https://github.com/mvbasov/SBCCtl/blob/master/Images/CalipersProtocol/00_DataTransfer.png)
+![DataTransfer](img/CalipersProtocol/00_DataTransfer.png)
 ![24BitsTransfer](https://github.com/mvbasov/SBCCtl/blob/master/Images/CalipersProtocol/01_24BitsTransfer.png)
 ![24BitsTransfer 2](https://github.com/mvbasov/SBCCtl/blob/master/Images/CalipersProtocol/02_24BitsTransfer.png)
 ![4BitsTransfer](https://github.com/mvbasov/SBCCtl/blob/master/Images/CalipersProtocol/03_4BitsTransfer.png)
