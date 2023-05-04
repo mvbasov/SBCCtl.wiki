@@ -13,6 +13,8 @@ U - units (1 mm, 0 inch)
 ? - unknown
 ```
 
+Pay attention: [LevelShifter](LevelShifter) invert signals.
+
 ![DataTransfer](img/CalipersProtocol/00_DataTransfer.png)
 ![24BitsTransfer](img/CalipersProtocol/01_24BitsTransfer.png)
 ![24BitsTransfer 2](img/CalipersProtocol/02_24BitsTransfer.png)
