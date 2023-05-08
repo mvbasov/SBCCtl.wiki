@@ -15,7 +15,7 @@ U - units (0 inch, 1 mm)
 Pay attention: [LevelShifter](LevelShifter) **invert** signals.
 
 ```
-0010 1011 0000 0000 0000 1000 (LSB at left) =  0b(0001)00000000000011010100 = 2.12mm
+0010 1011 0000 0000 0000 1000 (LSB at left) =  0b(0001)00000000000011010100 = -2.12mm
 ```
 ![Calipers bits mm](img/CalipersProtocol/00_Calipers_bits_mm.png)
 
